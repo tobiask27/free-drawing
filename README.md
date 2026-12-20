@@ -141,7 +141,7 @@ flowchart LR
 ### 1. Install the server
 
 ```bash
-git clone https://github.com/TobiasKoehlerETH/free-drawing.git
+git clone https://github.com/tobiask27/free-drawing.git
 cd free-drawing
 uv sync                 # or: python -m pip install -e .
 ```
